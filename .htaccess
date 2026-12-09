@@ -1,0 +1,13 @@
+# Mbrojtje bazë për Apache (InfinityFree / AwardSpace / XAMPP)
+Options -Indexes
+
+# Mos lejo shkarkimin e skedarëve privatë përmes shfletuesit
+<FilesMatch "^(config\.php|config\.example\.php|database\.sql|README\.md|\.gitignore)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>

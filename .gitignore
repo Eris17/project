@@ -1,0 +1,15 @@
+# Skedarë privatë: kurrë mos i ngarko në GitHub
+config.php
+.env
+.env.*
+
+# Logje dhe skedarë të përkohshëm
+*.log
+error_log
+.DS_Store
+Thumbs.db
+
+# Mjete editori
+.vscode/
+.idea/
+node_modules/
